@@ -206,7 +206,7 @@ Nous avons exploré huit variantes :
 8. Comparaison avec un modèle de référence.
 
 <p align="center">
-<img width="933" height="1360" alt="Crazy 8s - Nuage de points" src="https://github.com/user-attachments/assets/663fa6dd-8169-4282-9e19-2260dfcab369" />
+<img width="550" alt="Crazy 8s - Nuage de points" src="https://github.com/user-attachments/assets/663fa6dd-8169-4282-9e19-2260dfcab369" />
 
 </p>
 
@@ -224,7 +224,7 @@ Nous avons également exploré huit variantes :
 8. Heatmap selon la durée de génération et d'autres caractéristiques.
 
 <p align="center">
-<img width="1397" height="1913" alt="Crazy 8s - Heatmap" src="https://github.com/user-attachments/assets/8b74ede7-8138-48a0-a2a1-f37a41e2fa6d" />
+<img width="550" alt="Crazy 8s - Heatmap" src="https://github.com/user-attachments/assets/8b74ede7-8138-48a0-a2a1-f37a41e2fa6d" />
 </p>
 
 ### 6.4. Raffiner : les trois variantes retenues

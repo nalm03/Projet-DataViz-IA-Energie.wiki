@@ -141,27 +141,26 @@ Lors de notre phase de brainstorming, nous avons imaginé dix pistes de visualis
 - Un diagramme en barres groupées pour comparer la consommation selon le GPU utilisé.
 
 Les valeurs présentes dans les esquisses sont données à titre d’exemple.
-
 <p align="center">
-  <img width="220" alt="Heatmap modèles et tâches" src="https://github.com/user-attachments/assets/ae87eeeb-7e9f-41a7-9ec9-0e400c24cc38" />
-  <img width="220" alt="Courbe énergie et tokens" src="https://github.com/user-attachments/assets/5a9729fe-a560-4804-ba40-c9d25470158c" />
-  <img width="220" alt="Diagramme circulaire" src="https://github.com/user-attachments/assets/43926d5f-f40b-4533-aed4-c5d6e8114d01" />
+  <img width="220" height="240" alt="Heatmap" src="https://github.com/user-attachments/assets/ae87eeeb-7e9f-41a7-9ec9-0e400c24cc38" />
+  <img width="220" height="240" alt="Courbe énergie et tokens" src="https://github.com/user-attachments/assets/5a9729fe-a560-4804-ba40-c9d25470158c" />
+  <img width="220" height="240" alt="Diagramme circulaire" src="https://github.com/user-attachments/assets/43926d5f-f40b-4533-aed4-c5d6e8114d01" />
 </p>
 
 <p align="center">
-  <img width="220" alt="Diagramme de Sankey" src="https://github.com/user-attachments/assets/0adca53c-48fe-4dcf-b453-c8f351397252" />
-  <img width="220" alt="Comparaison des modèles" src="https://github.com/user-attachments/assets/f7703ac1-3566-42b9-a76f-e320ca095121" />
-  <img width="220" alt="Diagramme radar" src="https://github.com/user-attachments/assets/9d98bf34-a4e8-4136-9a97-cab8864f991f" />
+  <img width="220" height="240" alt="Diagramme de Sankey" src="https://github.com/user-attachments/assets/0adca53c-48fe-4dcf-b453-c8f351397252" />
+  <img width="220" height="240" alt="Comparaison des modèles" src="https://github.com/user-attachments/assets/f7703ac1-3566-42b9-a76f-e320ca095121" />
+  <img width="220" height="240" alt="Diagramme radar" src="https://github.com/user-attachments/assets/9d98bf34-a4e8-4137-9a97-cab8864f991f" />
 </p>
 
 <p align="center">
-  <img width="220" alt="Performance et énergie" src="https://github.com/user-attachments/assets/bb9c38bc-eafd-4b59-8fae-9eff48e494f7" />
-  <img width="220" alt="Sessions pour un budget énergétique" src="https://github.com/user-attachments/assets/10f39059-fdb3-49e8-a24d-8d26abded819" />
-  <img width="220" alt="Plages d’incertitude" src="https://github.com/user-attachments/assets/52f788cf-2601-4141-a5d0-4c50d3e4432a" />
+  <img width="220" height="240" alt="Performance et énergie" src="https://github.com/user-attachments/assets/bb9c38bc-eafd-4b59-8fae-9eff48e494f7" />
+  <img width="220" height="240" alt="Budget énergétique" src="https://github.com/user-attachments/assets/10f39059-fdb3-49e8-a24d-8d26abded819" />
+  <img width="220" height="240" alt="Plages d'incertitude" src="https://github.com/user-attachments/assets/52f788cf-2601-4141-a5d0-4c50d3e4432a" />
 </p>
 
 <p align="center">
-  <img width="220" alt="Barres groupées par GPU" src="https://github.com/user-attachments/assets/490bce97-de21-4273-a202-b1fc597e9f25" />
+  <img width="220" height="240" alt="Barres groupées par GPU" src="https://github.com/user-attachments/assets/490bce97-de21-4273-a202-b1fc597e9f25" />
 </p>
 
 ### 6.2. Identification des données

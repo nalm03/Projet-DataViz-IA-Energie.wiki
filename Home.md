@@ -206,10 +206,12 @@ Ce graphique combine des barres représentant la consommation énergétique et u
 
 #### Maquettes numériques
 
-[Lien de maquette](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)
 Nous avons réalisé une version interactive de ces trois variantes en HTML, CSS et JavaScript. Les variantes 4 et 7 proposent également un mode d’affichage adapté aux personnes daltoniennes.
 
 Les trois maquettes sont regroupées dans un fichier HTML et utilisent actuellement des données fictives pour tester les graphiques et les interactions.
+
+[Lien de maquette](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)
+
 
 ### 6.5. Approche de conception envisagée
 

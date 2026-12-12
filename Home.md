@@ -215,5 +215,3 @@ Les trois maquettes sont regroupées dans un fichier HTML et utilisent actuellem
 Nous souhaitons partir de ces trois maquettes pour développer notre visualisation finale avec D3.js.
 
 Nous envisageons de regrouper les graphiques dans une même interface, avec des filtres par tâche, modèle, architecture et GPU. Nous aimerions également relier les graphiques entre eux pour faciliter la comparaison des modèles.
-
-Nous adapterons nos visualisations en fonction des données disponibles et des retours du professeur et des autres groupes.

@@ -78,29 +78,31 @@ Nous utilisons Discord pour échanger sur le projet et organiser nos séances de
 
 ### Sessions de travail prévues
 
-| Date | Travail prévu |
-| --- | --- |
-| 14 décembre 2026 | Exploration des données et finalisation des maquettes. |
-| 15 décembre 2026 | Séance banalisée et retours sur le projet. |
-| 18 décembre 2026 | Prise en compte des retours et préparation des données. |
-| 23 décembre 2026 | Développement des premières visualisations avec D3.js. |
-| 4 janvier 2027 | Développement des interactions et intégration des graphiques. |
-| 6 janvier 2027 | Séance banalisée et retours sur le projet. |
-| 9 janvier 2027 | Corrections et tests du site. |
-| 11 janvier 2027 | Préparation de la soutenance. |
-| 12 janvier 2027 | Soutenance. |
-| Du 13 au 23 janvier 2027 | Finalisation du projet et de la documentation. |
-| 23 janvier 2027 à 23h59 | Rendu final. |
+| Date                     | Travail prévu                                                |
+| ------------------------ | ------------------------------------------------------------ |
+| 14 décembre 2026         | Exploration des données et finalisation des maquettes.       |
+| 15 décembre 2026         | Séance banalisée et retours sur le projet.                   |
+| 18 décembre 2026         | Prise en compte des retours et préparation des données.      |
+| 23 décembre 2026         | Développement des premières visualisations avec D3.js.       |
+| 4 janvier 2027           | Développement des interactions et intégration des graphiques. |
+| 6 janvier 2027           | Séance banalisée et retours sur le projet.                   |
+| 9 janvier 2027           | Corrections et tests du site.                                |
+| 11 janvier 2027          | Préparation de la soutenance.                                |
+| 12 janvier 2027          | Soutenance.                                                  |
+| Du 13 au 23 janvier 2027 | Finalisation du projet et de la documentation.               |
+| 23 janvier 2027 à 23h59  | Rendu final.                                                 |
 
 Les dates de travail hors cours pourront être adaptées selon nos disponibilités.
 
 ### Répartition des rôles
 
-- Siyaman MOHAMED : recherche, nettoyage et préparation des données.
-- Doaa SAMADI : conception et développement des visualisations.
-- Nina ALLAM : développement des interactions et documentation.
+| Membre          | Responsabilités principales                                  |
+| --------------- | ------------------------------------------------------------ |
+| Siyaman MOHAMED | Préparation et structuration des données, développement des visualisations liées aux caractéristiques techniques des modèles. |
+| Doaa SAMADI     | Développement des visualisations liées à la comparaison énergétique des modèles selon les tâches, coordination de la documentation. |
+| Nina ALLAM      | Conception de l'interface graphique, développement des visualisations liées à l'influence du matériel et des configurations d'exécution. |
 
-Chaque membre participera à la conception et au développement du projet.
+Les rôles ne sont pas exclusifs : chaque membre participe à la conception, au développement D3.js, au traitement des données et aux tests.
 
 ### Choix techniques
 
@@ -278,7 +280,7 @@ Elle nous permet de tester la présentation des graphiques et les interactions a
 
 Les mesures et indicateurs affichés dans les maquettes devront être vérifiés et adaptés aux données réellement disponibles.
 
-[Lien de maquette](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)
+[[Lien de maquette](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)
 
 ### 6.5. Approche de conception envisagée
 
@@ -293,3 +295,16 @@ Enfin, la heatmap permettra de comparer plusieurs indicateurs techniques et éne
 Nous envisageons de regrouper ces trois visualisations dans une même interface, avec des filtres par tâche, modèle et GPU.
 
 Nous aimerions également relier les graphiques entre eux pour faciliter l'exploration et la comparaison des modèles.
+
+
+
+
+
+
+
+
+
+
+
+
+

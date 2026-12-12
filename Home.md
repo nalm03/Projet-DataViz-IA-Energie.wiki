@@ -18,7 +18,7 @@ Nous souhaitons permettre à l’utilisateur de :
 - Explorer les caractéristiques des modèles (nombre de paramètres, architecture) pour mieux comprendre les différences de consommation.
 - Comparer la consommation énergétique d’un même modèle selon le matériel utilisé.
 
-Nous avons choisi ces trois tâches pour permettre à l’utilisateur de repérer les différences de consommation entre les modèles, puis de chercher ce qui pourrait les expliquer.
+Ces trois tâches permettent de repérer les différences de consommation entre les modèles et d’explorer les facteurs qui pourraient les expliquer.
 
 ## 3. Sources de données choisies
 
@@ -28,9 +28,7 @@ https://huggingface.co/datasets/ml-energy/benchmark-v3
 
 Ce jeu de données contient des mesures de consommation énergétique de plusieurs modèles d’IA, ainsi que des informations sur le matériel utilisé et les conditions d’exécution.
 
-Cette source nous intéresse car elle correspond directement à notre sujet et permet notamment de comparer les résultats obtenus avec différents GPU.
-
-Cependant, toutes les configurations ne sont pas forcément disponibles pour chaque modèle. Il est également nécessaire de demander l’accès aux données sur Hugging Face.
+Il permet notamment de comparer les résultats obtenus avec différents GPU. Cependant, toutes les configurations ne sont pas forcément disponibles pour chaque modèle et l’accès aux données doit être demandé.
 
 ### AI Energy Score
 
@@ -38,13 +36,13 @@ https://huggingface.co/spaces/AIEnergyScore/Leaderboard/tree/main/data/energy
 
 Cette source contient des fichiers CSV avec des mesures de consommation énergétique pour différentes tâches, comme la génération de texte, la classification d’images ou le résumé de texte.
 
-Elle permet de comparer plusieurs modèles réalisant une même tâche. Cependant, les mesures sont principalement réalisées sur des GPU NVIDIA H100, ce qui limite les comparaisons entre différents types de matériel.
+Les mesures sont principalement réalisées sur des GPU NVIDIA H100, ce qui limite les comparaisons entre différents types de matériel.
 
 ### Fusion des données et plan de secours
 
-Nous prévoyons d’utiliser ML.ENERGY comme source principale. Nous ne prévoyons pas de fusionner les deux jeux de données, car les conditions de mesure peuvent être différentes.
+Nous prévoyons d’utiliser ML.ENERGY comme source principale, sans fusionner les deux jeux de données, car les conditions de mesure peuvent être différentes.
 
-Si certaines données sont manquantes ou inexploitables, nous pourrons utiliser AI Energy Score comme source de secours et adapter nos visualisations aux données disponibles.
+Si certaines données sont manquantes ou inexploitables, nous pourrons utiliser AI Energy Score comme source de secours et adapter nos visualisations.
 
 ## 4. Travaux connexes et inspirations
 
@@ -52,11 +50,9 @@ Si certaines données sont manquantes ou inexploitables, nous pourrons utiliser 
 
 https://ml.energy/leaderboard/
 
-Cette visualisation permet de comparer plusieurs modèles d’IA selon différents critères. Elle propose également des filtres pour explorer les données.
+Cette visualisation permet de comparer plusieurs modèles d’IA selon différents critères et propose des filtres pour explorer les données.
 
-Son point fort est la quantité d’informations disponibles sur les modèles et leurs conditions d’exécution.
-
-Cependant, elle contient beaucoup d’informations, ce qui peut rendre la lecture difficile. Nous aimerions proposer une interface plus simple pour comprendre les différences de consommation entre les modèles.
+Son point fort est la quantité d’informations disponibles. Cependant, cela peut rendre la lecture difficile. Nous aimerions proposer une interface plus simple.
 
 ### CLEER Dashboard
 
@@ -64,27 +60,21 @@ https://cleerdash.sustainableaigroup.com/
 
 Ce tableau de bord permet de comparer la consommation énergétique et les émissions de CO₂ de différents modèles d’IA.
 
-Nous trouvons intéressant de pouvoir modifier les conditions d’utilisation et observer les différences entre les modèles.
-
-Cependant, une partie des résultats repose sur des estimations. Nous souhaitons davantage nous concentrer sur les mesures de consommation et les caractéristiques techniques des modèles.
+Il est intéressant de pouvoir modifier les conditions d’utilisation. Cependant, une partie des résultats repose sur des estimations. Nous souhaitons davantage nous concentrer sur les mesures de consommation.
 
 ### How Hungry is AI?
 
 https://app.powerbi.com/view?r=eyJrIjoiZjVmOTI0MmMtY2U2Mi00ZTE2LTk2MGYtY2ZjNDMzODZkMjlmIiwidCI6IjQyNmQyYThkLTljY2QtNDI1NS04OTNkLTA2ODZhMzJjMTY4ZCIsImMiOjF9
 
-Ce tableau de bord présente des données sur l’impact environnemental de différents modèles de langage.
+Ce tableau de bord permet de comparer différents modèles de langage à partir de plusieurs indicateurs environnementaux.
 
-Son point fort est de présenter plusieurs indicateurs environnementaux et de permettre la comparaison entre différents modèles.
-
-Dans notre projet, nous souhaitons davantage mettre en évidence les facteurs qui peuvent expliquer les différences de consommation énergétique pour une même tâche.
+Nous aimerions aller plus loin dans la comparaison des modèles pour une même tâche et dans l’exploration des facteurs liés à leur consommation énergétique.
 
 ## 5. Organisation du groupe
 
 ### Moyens de communication
 
-Nous utilisons Discord pour échanger sur le projet, partager nos idées et organiser nos séances de travail.
-
-Nous utilisons également GitHub pour partager le code, la documentation et suivre l’avancement du projet.
+Nous utilisons Discord pour échanger sur le projet et organiser nos séances de travail, ainsi que GitHub pour partager le code, la documentation et suivre notre avancement.
 
 ### Sessions de travail prévues
 
@@ -94,15 +84,15 @@ Nous utilisons également GitHub pour partager le code, la documentation et suiv
 | 15 décembre 2026 | Séance banalisée et retours sur le projet. |
 | 18 décembre 2026 | Prise en compte des retours et préparation des données. |
 | 23 décembre 2026 | Développement des premières visualisations avec D3.js. |
-| 4 janvier 2027 | Développement des interactions et intégration des visualisations. |
-| 6 janvier 2027 | Séance banalisée et retours sur l’avancement du projet. |
-| 9 janvier 2027 | Corrections, améliorations et tests du site. |
-| 11 janvier 2027 | Préparation et répétition de la soutenance. |
-| 12 janvier 2027 | Soutenance du projet. |
+| 4 janvier 2027 | Développement des interactions et intégration des graphiques. |
+| 6 janvier 2027 | Séance banalisée et retours sur le projet. |
+| 9 janvier 2027 | Corrections et tests du site. |
+| 11 janvier 2027 | Préparation de la soutenance. |
+| 12 janvier 2027 | Soutenance. |
 | Du 13 au 23 janvier 2027 | Finalisation du projet et de la documentation. |
-| 23 janvier 2027 à 23h59 | Rendu final du projet. |
+| 23 janvier 2027 à 23h59 | Rendu final. |
 
-Les dates de travail hors cours sont prévisionnelles et pourront être adaptées selon nos disponibilités.
+Les dates de travail hors cours pourront être adaptées selon nos disponibilités.
 
 ### Répartition des rôles
 
@@ -110,37 +100,36 @@ Les dates de travail hors cours sont prévisionnelles et pourront être adaptée
 - Membre 2 : conception et développement des visualisations.
 - Membre 3 : développement des interactions et documentation.
 
-Chaque membre participera également à la conception et au développement du projet.
+Chaque membre participera à la conception et au développement du projet.
 
 ### Choix techniques
 
-Nous prévoyons d’utiliser les outils suivants :
-
-- Python et Pandas pour le nettoyage et la préparation des données.
-- CSV et JSON pour le stockage des données préparées.
-- HTML, CSS et JavaScript pour le développement du site.
-- D3.js pour la création des visualisations interactives.
-- Git et GitHub pour le développement collaboratif et le suivi du projet.
-- GitHub Pages pour la publication du site.
+- Python et Pandas : préparation et nettoyage des données.
+- CSV et JSON : stockage des données préparées.
+- HTML, CSS et JavaScript : développement du site.
+- D3.js : création des visualisations interactives.
+- Git et GitHub : développement collaboratif et suivi du projet.
+- GitHub Pages : publication du site.
 
 ## 6. Esquisses initiales
 
 ### 6.1. Brainstorming : les dix premières idées
 
-Lors de notre phase de brainstorming, nous avons imaginé dix pistes de visualisation pour répondre à notre problématique :
+Nous avons réalisé dix premières esquisses pour explorer différentes façons de répondre à notre problématique :
 
-- Une heatmap pour comparer la consommation énergétique des modèles selon les tâches.
-- Une courbe pour observer la consommation selon le nombre de tokens générés.
-- Un diagramme circulaire pour représenter la répartition de la consommation énergétique.
-- Un diagramme de Sankey pour représenter la répartition de l’énergie entre les composants.
-- Un diagramme en barres pour comparer la consommation des modèles pour une même tâche.
-- Un diagramme radar pour comparer plusieurs caractéristiques des modèles.
-- Un nuage de points pour comparer la performance et la consommation énergétique.
-- Un diagramme en barres pour comparer le nombre de sessions réalisables avec un même budget énergétique.
-- Un graphique avec des plages d’incertitude autour des estimations de consommation.
-- Un diagramme en barres groupées pour comparer la consommation selon le GPU utilisé.
+- Heatmap : consommation des modèles selon les tâches.
+- Courbe : consommation selon le nombre de tokens générés.
+- Diagramme circulaire : répartition de la consommation énergétique.
+- Diagramme de Sankey : répartition de l’énergie entre les composants.
+- Diagramme en barres : comparaison des modèles pour une même tâche.
+- Diagramme radar : comparaison des caractéristiques des modèles.
+- Nuage de points : performance et consommation énergétique.
+- Diagramme en barres : nombre de sessions pour un même budget énergétique.
+- Diagramme en barres avec plages d’incertitude.
+- Diagramme en barres groupées : comparaison selon le GPU utilisé.
 
 Les valeurs présentes dans les esquisses sont données à titre d’exemple.
+
 <p align="center">
   <img width="220" height="240" alt="Heatmap" src="https://github.com/user-attachments/assets/ae87eeeb-7e9f-41a7-9ec9-0e400c24cc38" />
   <img width="220" height="240" alt="Courbe énergie et tokens" src="https://github.com/user-attachments/assets/5a9729fe-a560-4804-ba40-c9d25470158c" />
@@ -165,84 +154,66 @@ Les valeurs présentes dans les esquisses sont données à titre d’exemple.
 
 ### 6.2. Identification des données
 
-Pour chaque esquisse, nous avons identifié les données disponibles, celles que nous aimerions avoir et celles que nous pourrions calculer ou simuler.
+Pour chaque esquisse, nous avons réfléchi aux données disponibles, aux données souhaitées et à celles que nous pourrions calculer ou simuler.
 
-Les principales données qui nous intéressent sont :
+Les principales données identifiées sont :
 
-- Le nom du modèle.
-- La tâche réalisée.
+- Le modèle et la tâche réalisée.
 - La consommation énergétique.
-- Le type et le nombre de GPU utilisés.
+- Le type et le nombre de GPU.
 - Le nombre de paramètres totaux et actifs.
 - L’architecture du modèle.
-- La puissance moyenne.
-- Le temps d’exécution.
+- La puissance moyenne et le temps d’exécution.
 - Le nombre de tokens générés.
 - Les scores de performance.
 
-Nous devons encore vérifier la disponibilité de certaines de ces informations dans notre jeu de données.
-
-Nous pourrons également calculer des indicateurs, comme les écarts de consommation entre les modèles ou la consommation par token, lorsque les données nécessaires sont disponibles.
+Nous devons encore vérifier la disponibilité de certaines de ces informations. Nous pourrons aussi calculer les écarts de consommation entre les modèles et la consommation par token si les données le permettent.
 
 ### 6.3. Cibler : Crazy 8s
 
-Parmi nos dix premières idées, nous avons choisi d’approfondir le diagramme en barres, car il permet de comparer facilement la consommation énergétique de plusieurs modèles pour une même tâche.
+Parmi les dix premières idées, nous avons choisi d’approfondir le diagramme en barres, car il permet de comparer facilement la consommation énergétique des modèles pour une même tâche.
 
-Nous avons ensuite imaginé différentes variantes de ce graphique :
+Nous avons exploré les huit variantes suivantes :
 
-- Variante 1 : menu déroulant pour choisir la tâche.
-- Variante 2 : sélection des modèles à afficher.
-- Variante 3 : curseur de consommation maximale.
-- Variante 4 : diagramme en barres groupées par GPU.
-- Variante 5 : plusieurs panneaux selon les tâches.
-- Variante 6 : infobulles détaillées.
-- Variante 7 : indicateur de performance.
-- Variante 8 : comparaison avec un modèle de référence.
+1. Menu déroulant pour choisir la tâche.
+2. Sélection des modèles.
+3. Curseur de consommation maximale.
+4. Barres groupées par GPU.
+5. Plusieurs panneaux selon les tâches.
+6. Infobulles détaillées.
+7. Indicateur de performance.
+8. Comparaison avec un modèle de référence.
 
 <p align="center">
-  <img width="550" alt="Crazy 8s : huit variantes du diagramme en barres" src="https://github.com/user-attachments/assets/9adbad3f-a14c-4f2e-a497-2c97291723fc" />
+  <img width="550" alt="Crazy 8s" src="https://github.com/user-attachments/assets/9adbad3f-a14c-4f2e-a497-2c97291723fc" />
 </p>
 
-### 6.4. Raffiner : sélection des trois meilleures variantes
+### 6.4. Raffiner : les trois variantes retenues
 
-Parmi les huit variantes présentées, nous avons retenu les variantes 4, 6 et 7.
+Nous avons retenu les variantes 4, 6 et 7, car elles permettent d’explorer différents aspects de notre problématique.
 
-#### Variante 4 : Diagramme en barres groupées par GPU
+#### Variante 4 : Barres groupées par GPU
 
-Ce graphique permet de comparer la consommation énergétique d’un même modèle selon le GPU utilisé. Chaque couleur représente un type de GPU.
+Ce graphique permet de comparer la consommation énergétique d’un même modèle selon le GPU utilisé et d’étudier l’influence du matériel.
 
-L’utilisateur peut choisir une tâche et observer les différences de consommation selon le matériel utilisé.
+#### Variante 6 : Infobulles détaillées
 
-#### Variante 6 : Diagramme en barres avec infobulles détaillées
+En survolant une barre, l’utilisateur peut consulter les caractéristiques du modèle, comme son architecture, son nombre de paramètres, le GPU utilisé, la puissance moyenne et la durée d’exécution équivalente.
 
-Ce graphique permet de comparer la consommation énergétique de plusieurs modèles pour une même tâche.
+#### Variante 7 : Indicateur de performance
 
-En survolant une barre, l’utilisateur peut consulter différentes informations sur le modèle : son architecture, son nombre de paramètres totaux et actifs, le GPU utilisé, la puissance moyenne et la durée d’exécution équivalente.
-
-Les infobulles permettent d’afficher ces informations sans surcharger le graphique.
-
-#### Variante 7 : Diagramme en barres avec indicateur de performance
-
-Ce graphique combine des barres représentant la consommation énergétique et une courbe représentant le taux de réussite des modèles.
-
-L’objectif est de voir si les modèles qui consomment davantage d’énergie obtiennent aussi de meilleurs résultats.
-
-La réalisation de cette visualisation avec des données réelles dépendra de la disponibilité de scores de performance comparables.
+Ce graphique combine des barres représentant la consommation énergétique et une courbe représentant le taux de réussite. Il permet de voir si les modèles les plus énergivores obtiennent aussi de meilleurs résultats, à condition de disposer de scores de performance comparables.
 
 #### Maquettes numériques
 
-Nous avons réalisé une version plus détaillée et interactive de ces trois variantes en HTML, CSS et JavaScript.
+Nous avons réalisé une version interactive de ces trois variantes en HTML, CSS et JavaScript. Les variantes 4 et 7 proposent également un mode d’affichage adapté aux personnes daltoniennes.
 
-Les trois maquettes sont regroupées dans un même fichier HTML. Elles permettent de tester la sélection des tâches, les infobulles et les comparaisons entre les modèles. Les variantes 4 et 7 proposent également un mode d’affichage adapté aux personnes daltoniennes.
-
-Pour le moment, les maquettes utilisent des données fictives. Elles seront ensuite adaptées aux données réelles disponibles.
+Les trois maquettes sont regroupées dans un fichier HTML et utilisent actuellement des données fictives pour tester les graphiques et les interactions.
 
 ### 6.5. Approche de conception envisagée
 
 Nous souhaitons partir de ces trois maquettes pour développer notre visualisation finale avec D3.js.
 
-Nous aimerions regrouper les différents graphiques dans une même interface et proposer des filtres par tâche, modèle, architecture et GPU.
+Nous envisageons de regrouper les graphiques dans une même interface, avec des filtres par tâche, modèle, architecture et GPU. Nous aimerions également relier les graphiques entre eux pour faciliter la comparaison des modèles.
 
-Nous envisageons aussi de relier les graphiques entre eux. Par exemple, la sélection d’un modèle dans un graphique pourrait le mettre en évidence dans les autres.
-
-Pour comparer les modèles, nous essaierons de garder des conditions d’exécution comparables et une unité commune, comme l’énergie consommée par le GPU pour une requête.
+Nous adapterons nos visualisations en fonction des données disponibles et des retours du professeur et des autres groupes.

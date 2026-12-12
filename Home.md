@@ -96,9 +96,9 @@ Les dates de travail hors cours pourront être adaptées selon nos disponibilit�
 
 ### Répartition des rôles
 
-- Membre 1 : recherche, nettoyage et préparation des données.
-- Membre 2 : conception et développement des visualisations.
-- Membre 3 : développement des interactions et documentation.
+- Siyaman MOHAMED : recherche, nettoyage et préparation des données.
+- Doaa SAMADI : conception et développement des visualisations.
+- Nina ALLAM : développement des interactions et documentation.
 
 Chaque membre participera à la conception et au développement du projet.
 
@@ -171,7 +171,11 @@ Nous devons encore vérifier la disponibilité de certaines de ces informations.
 
 ### 6.3. Cibler : Crazy 8s
 
-Parmi les dix premières idées, nous avons choisi d’approfondir le diagramme en barres, car il permet de comparer facilement la consommation énergétique des modèles pour une même tâche.
+Parmi nos dix premières idées, nous avons choisi d'approfondir trois types de visualisations : le diagramme en barres, le nuage de points et la heatmap.
+
+Chaque membre du groupe a exploré huit variantes d'une visualisation, soit 24 esquisses au total.
+
+#### Diagramme en barres
 
 Nous avons exploré les huit variantes suivantes :
 
@@ -185,36 +189,107 @@ Nous avons exploré les huit variantes suivantes :
 8. Comparaison avec un modèle de référence.
 
 <p align="center">
-  <img width="550" alt="Crazy 8s" src="https://github.com/user-attachments/assets/9adbad3f-a14c-4f2e-a497-2c97291723fc" />
+  <img width="550" alt="Crazy 8s - Diagramme en barres" src="https://github.com/user-attachments/assets/9adbad3f-a14c-4f2e-a497-2c97291723fc" />
+</p>
+
+#### Nuage de points
+
+Nous avons exploré huit variantes :
+
+1. Nuage de points avec étiquettes.
+2. Taille des points selon le nombre de paramètres.
+3. Différenciation des points selon le GPU.
+4. Plusieurs panneaux selon les tâches.
+5. Ajout d'une frontière de Pareto.
+6. Regroupement par famille de modèles.
+7. Séparation en zones selon la performance et l'énergie.
+8. Comparaison avec un modèle de référence.
+
+<p align="center">
+<img width="933" height="1360" alt="Crazy 8s - Nuage de points" src="https://github.com/user-attachments/assets/663fa6dd-8169-4282-9e19-2260dfcab369" />
+
+</p>
+
+#### Heatmap
+
+Nous avons également exploré huit variantes :
+
+1. Intensité des couleurs selon les valeurs.
+2. Taille des cercles selon la consommation.
+3. Barres intégrées aux cellules.
+4. Heatmap avec diagrammes en barres récapitulatifs.
+5. Heatmap divisée selon les GPU.
+6. Comparaison des écarts énergétiques.
+7. Heatmap avec regroupement des modèles par architecture.
+8. Heatmap selon la durée de génération et d'autres caractéristiques.
+
+<p align="center">
+<img width="1397" height="1913" alt="Crazy 8s - Heatmap" src="https://github.com/user-attachments/assets/8b74ede7-8138-48a0-a2a1-f37a41e2fa6d" />
 </p>
 
 ### 6.4. Raffiner : les trois variantes retenues
 
-Nous avons retenu les variantes 4, 6 et 7, car elles permettent d’explorer différents aspects de notre problématique.
+Après avoir comparé les 24 esquisses, nous avons retenu trois variantes qui permettent d'explorer différents aspects de notre problématique.
 
-#### Variante 4 : Barres groupées par GPU
+#### 1. Diagramme en barres - Variante 6 : Infobulles détaillées
 
-Ce graphique permet de comparer la consommation énergétique d’un même modèle selon le GPU utilisé et d’étudier l’influence du matériel.
+Cette visualisation permet de comparer la consommation énergétique de plusieurs modèles d'IA pour une même tâche.
 
-#### Variante 6 : Infobulles détaillées
+Chaque barre représente un modèle et sa consommation énergétique.
 
-En survolant une barre, l’utilisateur peut consulter les caractéristiques du modèle, comme son architecture, son nombre de paramètres, le GPU utilisé, la puissance moyenne et la durée d’exécution équivalente.
+En survolant une barre, l'utilisateur peut consulter des informations complémentaires, comme le nom du modèle, le GPU utilisé, le nombre de paramètres et les caractéristiques de son exécution.
 
-#### Variante 7 : Indicateur de performance
+Nous avons retenu cette variante car elle permet de comparer facilement les consommations tout en donnant accès à des informations plus détaillées.
 
-Ce graphique combine des barres représentant la consommation énergétique et une courbe représentant le taux de réussite. Il permet de voir si les modèles les plus énergivores obtiennent aussi de meilleurs résultats, à condition de disposer de scores de performance comparables.
+#### 2. Nuage de points - Variante 2 : Taille des points selon le modèle
+
+Cette visualisation permet d'étudier les relations entre la consommation énergétique et les caractéristiques des modèles.
+
+Dans notre esquisse, l'axe horizontal représente la performance, tandis que l'axe vertical représente la consommation énergétique.
+
+La taille de chaque point varie selon le nombre de paramètres du modèle.
+
+Cette représentation permet de distinguer les modèles de différentes tailles et d'observer s'il existe une relation entre leur taille, leur consommation et leurs performances.
+
+Cependant, les données actuellement exploitées ne contiennent pas de score de performance directement comparable. Dans notre première maquette numérique, nous utilisons donc provisoirement le débit comme variable sur l'axe horizontal.
+
+#### 3. Heatmap - Variante 1 : Intensité des couleurs
+
+Cette visualisation permet de comparer plusieurs caractéristiques techniques et énergétiques des modèles d'IA dans un même tableau.
+
+Chaque ligne correspond à un modèle et chaque colonne à un indicateur :
+
+- Consommation énergétique.
+- Puissance GPU.
+- Nombre de paramètres.
+- Débit.
+
+Les cellules contiennent les valeurs des indicateurs, représentées également par différentes intensités de couleur.
+
+Comme les indicateurs possèdent des unités et des échelles différentes, nous prévoyons d'adapter l'échelle de couleurs à chaque colonne.
+
+Nous avons retenu cette variante car elle offre une vue d'ensemble des caractéristiques des modèles et permet de repérer rapidement les différences.
 
 #### Maquettes numériques
 
-Nous avons réalisé une version interactive de ces trois variantes en HTML, CSS et JavaScript. Les variantes 4 et 7 proposent également un mode d’affichage adapté aux personnes daltoniennes.
+Nous avons commencé à réaliser une maquette numérique regroupant les trois visualisations sélectionnées en HTML, CSS et JavaScript.
 
-Les trois maquettes sont regroupées dans un fichier HTML et utilisent actuellement des données fictives pour tester les graphiques et les interactions.
+Elle nous permet de tester la présentation des graphiques et les interactions avant leur développement final avec D3.js.
 
-[Lien de maquette](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)
+Les mesures et indicateurs affichés dans les maquettes devront être vérifiés et adaptés aux données réellement disponibles.
 
+[[Lien de maquette](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)
 
 ### 6.5. Approche de conception envisagée
 
 Nous souhaitons partir de ces trois maquettes pour développer notre visualisation finale avec D3.js.
 
-Nous envisageons de regrouper les graphiques dans une même interface, avec des filtres par tâche, modèle, architecture et GPU. Nous aimerions également relier les graphiques entre eux pour faciliter la comparaison des modèles.
+Le diagramme en barres permettra de comparer directement la consommation énergétique des modèles.
+
+Le nuage de points permettra d'explorer les relations entre la consommation, la taille et les performances des modèles, ou leur débit selon les données disponibles.
+
+Enfin, la heatmap permettra de comparer plusieurs indicateurs techniques et énergétiques dans une vue synthétique.
+
+Nous envisageons de regrouper ces trois visualisations dans une même interface, avec des filtres par tâche, modèle et GPU.
+
+Nous aimerions également relier les graphiques entre eux pour faciliter l'exploration et la comparaison des modèles.

@@ -41,7 +41,7 @@ Nous souhaitons permettre à l'utilisateur de :
 | [ML.ENERGY Benchmark](https://huggingface.co/datasets/ml-energy/benchmark-v3) | Consommation énergétique, puissance GPU, débit, caractéristiques des modèles et conditions d'exécution. | Accès soumis à acceptation des conditions. Toutes les configurations ne sont pas disponibles. |
 | [Language–Energy Divide](https://huggingface.co/datasets/MichiganNLP/language-energy-divide) | Consommation énergétique des modèles selon la langue des prompts, nombre de tokens et temps d'exécution. | Données centrées sur les modèles de langage et certaines configurations matérielles. |
 | [SweetSpot](https://doi.org/10.5281/zenodo.18714475) | Consommation énergétique, débit, latence, nombre de tokens et caractéristiques des modèles. | Nombre limité de modèles (13 LLM) et mesures réalisées sur GPU H100. |
-| [ELF](https://datasetcatalog.nlm.nih.gov/dataset?q=0003346687) | Puissance GPU, débit, latence et configurations matérielles pour différentes charges de travail. | Principalement consacré à l'influence des réglages GPU. L'énergie doit être calculée à partir des mesures disponibles. |
+| [ELF](https://zenodo.org/records/23074732) | Puissance GPU, débit, latence et configurations matérielles pour différentes charges de travail. | Principalement consacré à l'influence des réglages GPU. L'énergie doit être calculée à partir des mesures disponibles. |
 
 ### Choix des données
 

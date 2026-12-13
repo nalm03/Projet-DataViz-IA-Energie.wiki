@@ -100,7 +100,6 @@ Nous prévoyons d'utiliser les outils suivants :
 
 Nous avons réalisé dix premières esquisses pour explorer différentes façons de représenter la consommation énergétique des modèles d'IA.
 
-Les valeurs utilisées dans ces esquisses sont données à titre d'exemple.
 
 *Cliquez sur les esquisses pour les afficher en taille réelle.*
 

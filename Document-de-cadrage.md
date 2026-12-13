@@ -38,16 +38,18 @@ Nous souhaitons permettre à l'utilisateur de :
 
 | Source | Données disponibles | Limites |
 |---|---|---|
-| [ML.ENERGY Benchmark](https://huggingface.co/datasets/ml-energy/benchmark-v3) | Consommation énergétique des modèles d'IA, matériel utilisé et conditions d'exécution. | Accès aux données sur demande. Toutes les configurations ne sont pas disponibles. |
-| [AI Energy Score](https://huggingface.co/spaces/AIEnergyScore/Leaderboard/tree/main/data/energy) | Mesures énergétiques pour différentes tâches, comme la génération de texte, la classification d'images et le résumé de texte. | Mesures principalement réalisées sur des GPU NVIDIA H100. |
+| [ML.ENERGY Benchmark](https://huggingface.co/datasets/ml-energy/benchmark-v3) | Consommation énergétique, puissance GPU, débit, caractéristiques des modèles et conditions d'exécution. | Accès soumis à acceptation des conditions. Toutes les configurations ne sont pas disponibles. |
+| [Language–Energy Divide](https://huggingface.co/datasets/MichiganNLP/language-energy-divide) | Consommation énergétique des modèles selon la langue des prompts, nombre de tokens et temps d'exécution. | Données centrées sur les modèles de langage et certaines configurations matérielles. |
+| [SweetSpot](https://doi.org/10.5281/zenodo.18714475) | Consommation énergétique, débit, latence, nombre de tokens et caractéristiques des modèles. | Nombre limité de modèles (13 LLM) et mesures réalisées sur GPU H100. |
+| [ELF](https://datasetcatalog.nlm.nih.gov/dataset?q=0003346687) | Puissance GPU, débit, latence et configurations matérielles pour différentes charges de travail. | Principalement consacré à l'influence des réglages GPU. L'énergie doit être calculée à partir des mesures disponibles. |
 
 ### Choix des données
 
-Nous prévoyons d'utiliser ML.ENERGY comme source principale.
+Nous avons retenu quatre sources de données qui permettent d'étudier différents facteurs pouvant influencer la consommation énergétique des modèles d'IA : leurs caractéristiques techniques, le matériel utilisé, les conditions d'exécution et la langue des prompts.
 
-Nous préférons ne pas mélanger directement les deux jeux de données, car les mesures n'ont pas forcément été réalisées dans les mêmes conditions.
+Nous prévoyons de privilégier ML.ENERGY pour nos visualisations, car cette source contient plusieurs des indicateurs dont nous avons besoin. Les autres jeux de données pourront être utilisés selon leur pertinence et les données disponibles.
 
-Si les données de ML.ENERGY sont insuffisantes ou difficiles à exploiter, nous pourrons utiliser AI Energy Score comme source de secours et adapter nos visualisations.
+Nous veillerons à ne pas comparer directement des mesures issues de protocoles expérimentaux différents.
 
 ## 5. Travaux connexes et inspirations
 

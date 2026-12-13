@@ -96,62 +96,89 @@ Nous prévoyons d'utiliser les outils suivants :
 - **GitHub Pages** : publication du site.
 
 ## 7. Esquisses et conception
-
 ### 7.1. Brainstorming : les dix premières idées
 
 Nous avons réalisé dix premières esquisses pour explorer différentes façons de représenter la consommation énergétique des modèles d'IA.
 
 Les valeurs utilisées dans ces esquisses sont données à titre d'exemple.
 
+*Cliquez sur les esquisses pour les afficher en taille réelle.*
+
 <table>
 <tr>
 <td align="center" width="33%">
-<img width="180" alt="Heatmap" src="https://github.com/user-attachments/assets/ae87eeeb-7e9f-41a7-9ec9-0e400c24cc38" /><br>
+<a href="https://github.com/user-attachments/assets/ae87eeeb-7e9f-41a7-9ec9-0e400c24cc38">
+<img width="180" alt="Heatmap" src="https://github.com/user-attachments/assets/ae87eeeb-7e9f-41a7-9ec9-0e400c24cc38" />
+</a><br>
 <sub>1. Heatmap : consommation selon les tâches</sub>
 </td>
+
 <td align="center" width="33%">
-<img width="180" alt="Courbe" src="https://github.com/user-attachments/assets/5a9729fe-a560-4804-ba40-c9d25470158c" /><br>
+<a href="https://github.com/user-attachments/assets/5a9729fe-a560-4804-ba40-c9d25470158c">
+<img width="180" alt="Courbe" src="https://github.com/user-attachments/assets/5a9729fe-a560-4804-ba40-c9d25470158c" />
+</a><br>
 <sub>2. Consommation selon le nombre de tokens</sub>
 </td>
+
 <td align="center" width="33%">
-<img width="180" alt="Diagramme circulaire" src="https://github.com/user-attachments/assets/43926d5f-f40b-4533-aed4-c5d6e8114d01" /><br>
+<a href="https://github.com/user-attachments/assets/43926d5f-f40b-4533-aed4-c5d6e8114d01">
+<img width="180" alt="Diagramme circulaire" src="https://github.com/user-attachments/assets/43926d5f-f40b-4533-aed4-c5d6e8114d01" />
+</a><br>
 <sub>3. Répartition de la consommation énergétique</sub>
 </td>
 </tr>
 
 <tr>
 <td align="center">
-<img width="180" alt="Sankey" src="https://github.com/user-attachments/assets/0adca53c-48fe-4dcf-b453-c8f351397252" /><br>
+<a href="https://github.com/user-attachments/assets/0adca53c-48fe-4dcf-b453-c8f351397252">
+<img width="180" alt="Sankey" src="https://github.com/user-attachments/assets/0adca53c-48fe-4dcf-b453-c8f351397252" />
+</a><br>
 <sub>4. Répartition de l'énergie entre les composants</sub>
 </td>
+
 <td align="center">
-<img width="180" alt="Diagramme en barres" src="https://github.com/user-attachments/assets/f7703ac1-3566-42b9-a76f-e320ca095121" /><br>
+<a href="https://github.com/user-attachments/assets/f7703ac1-3566-42b9-a76f-e320ca095121">
+<img width="180" alt="Diagramme en barres" src="https://github.com/user-attachments/assets/f7703ac1-3566-42b9-a76f-e320ca095121" />
+</a><br>
 <sub>5. Comparaison des modèles pour une même tâche</sub>
 </td>
+
 <td align="center">
-<img width="180" alt="Radar" src="https://github.com/user-attachments/assets/9d98bf34-a4e8-4137-9a97-cab8864f991f" /><br>
+<a href="https://github.com/user-attachments/assets/9d98bf34-a4e8-4137-9a97-cab8864f991f">
+<img width="180" alt="Radar" src="https://github.com/user-attachments/assets/9d98bf34-a4e8-4137-9a97-cab8864f991f" />
+</a><br>
 <sub>6. Comparaison des caractéristiques des modèles</sub>
 </td>
 </tr>
 
 <tr>
 <td align="center">
-<img width="180" alt="Nuage de points" src="https://github.com/user-attachments/assets/bb9c38bc-eafd-4b59-8fae-9eff48e494f7" /><br>
+<a href="https://github.com/user-attachments/assets/bb9c38bc-eafd-4b59-8fae-9eff48e494f7">
+<img width="180" alt="Nuage de points" src="https://github.com/user-attachments/assets/bb9c38bc-eafd-4b59-8fae-9eff48e494f7" />
+</a><br>
 <sub>7. Performance et consommation énergétique</sub>
 </td>
+
 <td align="center">
-<img width="180" alt="Budget énergétique" src="https://github.com/user-attachments/assets/10f39059-fdb3-49e8-a24d-8d26abded819" /><br>
+<a href="https://github.com/user-attachments/assets/10f39059-fdb3-49e8-a24d-8d26abded819">
+<img width="180" alt="Budget énergétique" src="https://github.com/user-attachments/assets/10f39059-fdb3-49e8-a24d-8d26abded819" />
+</a><br>
 <sub>8. Nombre de sessions pour un même budget énergétique</sub>
 </td>
+
 <td align="center">
-<img width="180" alt="Incertitude" src="https://github.com/user-attachments/assets/52f788cf-2601-4141-a5d0-4c50d3e4432a" /><br>
+<a href="https://github.com/user-attachments/assets/52f788cf-2601-4141-a5d0-4c50d3e4432a">
+<img width="180" alt="Incertitude" src="https://github.com/user-attachments/assets/52f788cf-2601-4141-a5d0-4c50d3e4432a" />
+</a><br>
 <sub>9. Diagramme en barres avec plages d'incertitude</sub>
 </td>
 </tr>
 
 <tr>
 <td colspan="3" align="center">
-<img width="180" alt="Comparaison GPU" src="https://github.com/user-attachments/assets/490bce97-de21-4273-a202-b1fc597e9f25" /><br>
+<a href="https://github.com/user-attachments/assets/490bce97-de21-4273-a202-b1fc597e9f25">
+<img width="180" alt="Comparaison GPU" src="https://github.com/user-attachments/assets/490bce97-de21-4273-a202-b1fc597e9f25" />
+</a><br>
 <sub>10. Comparaison selon le GPU utilisé</sub>
 </td>
 </tr>

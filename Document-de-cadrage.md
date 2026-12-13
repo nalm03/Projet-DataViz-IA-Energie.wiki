@@ -250,8 +250,6 @@ Ce graphique permet d'étudier le lien entre la consommation énergétique et le
 
 L'axe vertical représente la consommation énergétique et la taille des points varie selon le nombre de paramètres. Dans notre esquisse, l'axe horizontal représente la performance.
 
-Comme nous n'avons pas encore de scores de performance directement comparables, nous utilisons provisoirement le débit sur l'axe horizontal dans notre maquette.
-
 #### 3. Heatmap : Variante 1, intensité des couleurs
 
 Cette visualisation permet de comparer plusieurs caractéristiques des modèles dans un même tableau.

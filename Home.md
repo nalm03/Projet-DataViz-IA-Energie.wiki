@@ -280,7 +280,7 @@ Elle nous permet de tester la présentation des graphiques et les interactions a
 
 Les mesures et indicateurs affichés dans les maquettes devront être vérifiés et adaptés aux données réellement disponibles.
 
-[[Lien de maquette](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)
+[Lien de maquette](https://nalm03.github.io/Projet-DataViz-IA-Energie/maquette/)
 
 ### 6.5. Approche de conception envisagée
 

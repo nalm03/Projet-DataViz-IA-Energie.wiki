@@ -12,7 +12,7 @@ Ils souhaitent aider les habitants et les décideurs locaux à comprendre commen
 
 ### Clarifier si le problème vous semble valide.
 
-Le problème nous semble pertinent et d’actualité, notamment avec le développement de l’intelligence artificielle. On aimerait savoir si les nouveaux data centers sont prévus dans des zones où les habitants font déjà régulièrement face à des restrictions d’eau.
+Le problème nous semble pertinent et d’actualité, notamment avec le développement de l’intelligence artificielle. On pense qu’il serait intéressant de regarder si les nouveaux data centers sont prévus dans des zones déjà régulièrement touchées par des restrictions d’eau, afin d’aider les décideurs locaux à mieux anticiper les éventuels conflits d’usage.
 
 ## État de l’art
 

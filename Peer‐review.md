@@ -12,7 +12,7 @@ Ils souhaitent aider les habitants et les décideurs locaux à comprendre commen
 
 ### Clarifier si le problème vous semble valide.
 
-Le problème nous semble pertinent et d’actualité, notamment avec le développement de l’intelligence artificielle. On pense qu’il serait intéressant de regarder si les nouveaux data centers sont prévus dans des zones déjà régulièrement touchées par des restrictions d’eau, afin d’aider les décideurs locaux à mieux anticiper les éventuels conflits d’usage.
+Le problème nous semble pertinent et d’actualité, notamment avec le développement de l’intelligence artificielle. On pense qu’il serait intéressant de préciser les besoins des différents décideurs locaux. Par exemple, un élu chargé de l’aménagement du territoire pourrait s’intéresser à la répartition des futurs data centers, tandis qu’un élu chargé de la gestion de l’eau chercherait à évaluer leur impact sur les ressources disponibles, notamment en période de sécheresse.
 
 ## État de l’art
 
@@ -36,8 +36,8 @@ Cet article étudie comment l’impact environnemental des data centers varie se
 
 ### Expliquer ce que vous auriez fait différemment (3 suggestions).
 
-- Nous aurions donné plus de place à la consommation d’eau, qui est moins présente dans les maquettes que la consommation électrique.
-- Nous aurions indiqué ce que représentent les estimations en TWh par rapport à la consommation totale d’électricité en France, pour rendre les chiffres plus faciles à comprendre pour le public visé.
+- Nous aurions accordé davantage de place à la consommation d’eau à l’échelle nationale et régionale, puisqu’elle est principalement abordée à travers le cas du port de Marseille. Il aurait notamment été intéressant de mettre en relation la localisation des data centers avec les zones régulièrement touchées par la sécheresse.
+- Nous aurions accompagné les estimations en TWh de leur équivalent en pourcentage de la consommation totale d’électricité en France, afin de donner un ordre de grandeur plus parlant pour le public visé
 - Sur la carte de France, lorsqu’une opposition concerne un data center précis, nous aurions ajouté un contour rouge autour du point correspondant pour faciliter l’identification du site concerné.
 
 ### Expliquer ce que vous aimeriez voir (3 suggestions).
